@@ -1,0 +1,70 @@
+syntax = "proto3";
+
+package com.robbytech.hveeavatar;
+
+message HveeAvatarARKitMessage {
+  enum BlendshapeName {
+    BROW_DOWN_LEFT = 0;
+    BROW_DOWN_RIGHT = 1;
+    BROW_INNER_UP = 2;
+    BROW_OUTER_UP_LEFT = 3;
+    BROW_OUTER_UP_RIGHT = 4;
+    CHEEK_PUFF = 5;
+    CHEEK_SQUINT_LEFT = 6;
+    CHEEK_SQUINT_RIGHT = 7;
+    EYE_BLINK_LEFT = 8;
+    EYE_BLINK_RIGHT = 9;
+    EYE_LOOK_DOWN_LEFT = 10;
+    EYE_LOOK_DOWN_RIGHT = 11;
+    EYE_LOOK_IN_LEFT = 12;
+    EYE_LOOK_IN_RIGHT = 13;
+    EYE_LOOK_OUT_LEFT = 14;
+    EYE_LOOK_OUT_RIGHT = 15;
+    EYE_LOOK_UP_LEFT = 16;
+    EYE_LOOK_UP_RIGHT = 17;
+    EYE_SQUINT_LEFT = 18;
+    EYE_SQUINT_RIGHT = 19;
+    EYE_WIDE_LEFT = 20;
+    EYE_WIDE_RIGHT = 21;
+    JAW_FORWARD = 22;
+    JAW_LEFT = 23;
+    JAW_OPEN = 24;
+    JAW_RIGHT = 25;
+    MOUTH_CLOSE = 26;
+    MOUTH_DIMPLE_LEFT = 27;
+    MOUTH_DIMPLE_RIGHT = 28;
+    MOUTH_FROWN_LEFT = 29;
+    MOUTH_FROWN_RIGHT = 30;
+    MOUTH_FUNNEL = 31;
+    MOUTH_LEFT = 32;
+    MOUTH_LOWER_DOWN_LEFT = 33;
+    MOUTH_LOWER_DOWN_RIGHT = 34;
+    MOUTH_PRESS_LEFT = 35;
+    MOUTH_PRESS_RIGHT = 36;
+    MOUTH_PUCKER = 37;
+    MOUTH_RIGHT = 38;
+    MOUTH_ROLL_LOWER = 39;
+    MOUTH_ROLL_UPPER = 40;
+    MOUTH_SHRUG_LOWER = 41;
+    MOUTH_SHRUG_UPPER = 42;
+    MOUTH_SMILE_LEFT = 43;
+    MOUTH_SMILE_RIGHT = 44;
+    MOUTH_STRETCH_LEFT = 45;
+    MOUTH_STRETCH_RIGHT = 46;
+    MOUTH_UPPER_UP_LEFT = 47;
+    MOUTH_UPPER_UP_RIGHT = 48;
+    NOSE_SNEER_LEFT = 49;
+    NOSE_SNEER_RIGHT = 50;
+    TONGUE_OUT = 51;
+  }
+  // Must contain exactly 52 elements
+  repeated float blendshape = 1;
+  // Must contain exactly 3 elements, elements are stored in (x,y,z) format
+  repeated float head_pos = 2;
+  // Must contain exactly 3 elements, elements are stored in (x,y,z) format
+  repeated float head_angle = 3;
+  // Must contain exactly 3 elements, elements are stored in (x,y,z) format
+  repeated float eye_left_angle = 4;
+  // Must contain exactly 3 elements, elements are stored in (x,y,z) format
+  repeated float eye_right_angle = 5;
+}
