@@ -67,7 +67,6 @@ To stop streaming, send a UDP packet with the content `StopStreaming_HveeAvatar`
 ## Installation
 
 Install the app on Huawei Appgallery
-//TODO: add link to the app
 
 ## Authors and acknowledgment
 Elijah Goh Yong En
