@@ -4,7 +4,7 @@ This repository contains the manual and public files for the HVeeAvatar project.
 
 ## Introduction
 
-HVeeAvatar is an app for Huawei devices running kirin processor. Similar to apps for the iphone like IFacialMocap or its successor FaceMotion3D, it uses the device's camera (and 3D TOF sensor if included) to track the user's facial expressions and movements. It then converts the data into ARKit format for sending to apps such as VBridger (Recommended) or to VTubeStudio directly as a fallback. Developers can also use the included protobuf files in the `protobuf` folder to interface with the app.
+HVeeAvatar is an app for Huawei devices running Kirin processor. Similar to apps for the IPhone like IFacialMocap or its successor FaceMotion3D, it uses the device's camera (and 3D TOF sensor if included) to track the user's facial expressions and movements. It then converts the data into ARKit format for sending to apps such as VBridger (Recommended) or to VTubeStudio directly as a fallback. Developers can also use the included protobuf files in the `protobuf` folder to interface with the app.
 
 ## Compatible Devices
 
@@ -35,7 +35,7 @@ This app was built with VBridger in mind, to use it with VBridger:
   2. Set the `Server Port` to the port you want the device to listen to, or leave it default at 49993
 2. Return to the main page and press Start to start the app server.
 3. Set the communication format of VBridger to `FaceMotion3D`
-4. Put the huawei device's ip address in the `IP Address` field.
+4. Put the Huawei device's IP address in the `IP Address` field.
 5. In the settings for VBridger, ensure the port for `FaceMotion3D` matches the port that you set in HVeeAvatar.
 6. Click `Connect to IPhone` and check whether the model begins to move.
 
@@ -66,7 +66,7 @@ To stop streaming, send a UDP packet with the content `StopStreaming_HveeAvatar`
 
 ## Installation
 
-Install the app on Huawei Appgallery
+Install the app on Huawei AppGallery
 
 ## Authors and acknowledgment
 Elijah Goh Yong En
