@@ -8,7 +8,7 @@ Contact Email: egoh6218@gmail.com
 
 
 
-1\. No Data Collection
+# No Data Collection
 
 
 
@@ -16,21 +16,20 @@ HVeeAvatar is a free application that does not collect, store, transmit, or shar
 
 
 
-2\. Third-Party Services \& Analytics
+# Third-Party Services \& Analytics
 
 
 
-This app integrates the HMS Core AR Engine SDK provided by Huawei Device Co., Ltd. to support augmented reality features.
+This app integrates the following third-party SDKs with the following privacy policies:
 
-• Collected Data: Device identifiers, hardware/OS details, region settings, motion sensor data, app usage statistics, and cloud-recognition images.
+1. HMS Core AR Engine SDK
 
-• Purpose: To run core AR tracking functionalities and analyze SDK performance.
+   - Provider: Huawei Device Co., Ltd.
+   - Type of personal information collected: device information, app information, and images
+   - Purpose of use: To provide developers' apps with basic AR capabilities such as motion tracking, environment tracking, and human body and face tracking
+   - Privacy policy: [SDK Privacy and Security Statement](https://developer.huawei.com/consumer/en/doc/graphics-Guides/arenginesdk-data-security-0000001294711429)
 
-• More Information: See the [Huawei AR Engine SDK Privacy and Security Statement.](https://developer.huawei.com/consumer/en/doc/graphics-Guides/arenginesdk-data-security-0000001294711429)
-
-
-
-3\. Children’s Privacy
+# Children’s Privacy
 
 
 
@@ -38,7 +37,7 @@ HVeeAvatar is not directed at children under 13 (or the applicable age threshold
 
 
 
-4\. Changes to This Privacy Policy
+# Changes to This Privacy Policy
 
 
 
@@ -46,7 +45,7 @@ We may update this Privacy Policy from time to time. Any changes will be posted 
 
 
 
-5\. Contact Us
+# Contact Us
 
 
 
