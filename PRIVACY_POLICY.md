@@ -26,7 +26,7 @@ This app integrates the HMS Core AR Engine SDK provided by Huawei Device Co., Lt
 
 • Purpose: To run core AR tracking functionalities and analyze SDK performance.
 
-• More Information: See the \[Huawei AR Engine SDK Privacy and Security Statement.](https://developer.huawei.com/consumer/en/doc/graphics-Guides/arenginesdk-data-security-0000001294711429)
+• More Information: See the [Huawei AR Engine SDK Privacy and Security Statement.](https://developer.huawei.com/consumer/en/doc/graphics-Guides/arenginesdk-data-security-0000001294711429)
 
 
 
